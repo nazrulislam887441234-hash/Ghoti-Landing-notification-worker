@@ -1,0 +1,17 @@
+name = "ghoti-landing-notification-worker"
+main = "src/index.js"
+compatibility_date = "2026-12-17"
+workers_dev = true
+
+[triggers]
+crons = ["0 5 * * *", "0 13 * * *"]
+
+[ai]
+binding = "AI"
+
+[[kv_namespaces]]
+binding = "HISTORY"
+id = "6c9fa8439aa44308b0da509a87923d54"
+
+[observability]
+enabled = true
