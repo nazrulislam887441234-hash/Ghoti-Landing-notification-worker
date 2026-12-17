@@ -80,7 +80,10 @@ async function sendFCM(env, title, body) {
       body: JSON.stringify({ message: {
         topic: "all_users",
         notification: { title, body },
-        android: { priority: "high" }
+        android: {
+          priority: "high",
+          restricted_package_name: "com.ghotimarket.landing"
+        }
       }})
     }
   );
